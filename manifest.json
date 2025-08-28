@@ -1,0 +1,18 @@
+{
+  "manifest_version": 2,
+  "name": "HideShitOverview",
+  "version": "1.0",
+
+  "description": "removes the shit overview on the alphabet search engine, simple as that",
+
+  "icons": {
+    "96": "icons/hideShitOverview.png"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.google.com/*"],
+      "js": ["unshit.js"]
+    }
+  ]
+}
